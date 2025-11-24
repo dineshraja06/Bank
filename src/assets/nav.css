@@ -1,0 +1,209 @@
+/* ---------------------------------------------------
+    GLOBAL THEME – PERFECT FOR GREEN BACKGROUND IMAGE
+-----------------------------------------------------*/
+
+:root {
+  --brand-green: #065F46;         
+  --brand-green-dark: #034232;    
+  --accent-green: #1FA97A;        
+  --mint-soft: #D9F7E9;           
+  --background-soft: #F1F7F4;     
+  --card-bg: #FFFFFF;             
+  --border-light: #C7D7CD;        
+  --text-main: #0C1A15;           
+  --text-muted: #4E5F57;          
+  --shadow-green: rgba(6, 104, 70, 0.15);
+}
+
+/* Main Background */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(
+      rgba(6, 95, 70, 0.45),
+      rgba(6, 95, 70, 0.45)
+    ),
+    url("https://static.vecteezy.com/system/resources/previews/007/343/520/non_2x/green-abstract-geometric-background-with-a-rectangular-pattern-suitable-for-website-design-posters-and-banners-vector.jpg") center/cover fixed;
+  font-family: "Poppins", sans-serif;
+  color: var(--text-main);
+}
+
+/* Global Card Style */
+.card {
+  background: var(--card-bg);
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px var(--shadow-green);
+  width: 380px;
+}
+
+/* Inputs */
+input {
+  padding: 14px;
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: var(--accent-green);
+  box-shadow: 0 0 6px rgba(31, 169, 122, 0.4);
+}
+
+/* Buttons */
+button {
+  padding: 14px;
+  background: var(--brand-green);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: var(--brand-green-dark);
+}
+
+/* ---------------------------------------------------
+    FORMS – CREATE ACCOUNT / LOGIN
+-----------------------------------------------------*/
+
+.main-center {
+  display: flex;
+  justify-content: center;
+  margin-top: 70px;
+}
+
+.form-title {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: var(--brand-green);
+}
+
+.create form,
+.login form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.create,
+.login {
+  display: flex;
+  justify-content: center;
+}
+
+/* ---------------------------------------------------
+    DASHBOARD LAYOUT
+-----------------------------------------------------*/
+
+.dashboard-layout {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.dash-sidebar {
+  width: 250px;
+  background: rgba(255, 255, 255, 0.96);
+  border-right: 5px solid var(--brand-green);
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.dash-sidebar h2 {
+  color: var(--brand-green);
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.dash-link {
+  padding: 14px;
+  margin: 6px 0;
+  border-radius: 9px;
+  text-decoration: none;
+  font-size: 17px;
+  color: var(--brand-green);
+  background: var(--mint-soft);
+  transition: 0.2s;
+}
+
+.dash-link:hover {
+  background: var(--brand-green);
+  color: white;
+}
+
+/* Dashboard Content */
+.dashboard {
+  flex-grow: 1;
+  padding: 40px;
+  background: var(--background-soft);
+}
+
+.dashboard-card {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px var(--shadow-green);
+  border-top: 4px solid var(--accent-green);
+  max-width: 900px;
+  margin: auto;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  background: #F4FAF6;
+  padding: 14px;
+  margin: 10px 0;
+  border: 1px solid var(--mint-soft);
+  border-radius: 10px;
+}
+
+.info-row span:first-child {
+  font-weight: 600;
+  color: var(--brand-green);
+}
+
+/* ---------------------------------------------------
+   WITHDRAW | DEPOSIT
+-----------------------------------------------------*/
+
+.withdraw-container,
+.depo {
+  width: 400px;
+  padding: 25px;
+  margin: auto;
+  margin-top: 70px;
+  background: rgba(255, 255, 255, 0.96);
+  border-left: 6px solid var(--accent-green);
+  border-radius: 14px;
+  box-shadow: 0 8px 25px var(--shadow-green);
+}
+
+.withdraw-container h2,
+.depo h2 {
+  color: var(--brand-green);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.withdraw-input,
+.depo input {
+  width: 100%;
+}
+
+.withdraw-btn,
+.depo button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+
